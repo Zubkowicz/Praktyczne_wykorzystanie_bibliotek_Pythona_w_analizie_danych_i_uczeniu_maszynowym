@@ -1,4 +1,6 @@
 # Predykcja dochodów 
+[![pl](https://img.shields.io/badge/lang-pl-green.svg)](https://github.com/Zubkowicz/Praktyczne_wykorzystanie_bibliotek_Pythona_w_analizie_danych_i_uczeniu_maszynowym/blob/main/README.md)
+[![en](https://img.shields.io/badge/lang-en-red.svg)](https://github.com/Zubkowicz/Praktyczne_wykorzystanie_bibliotek_Pythona_w_analizie_danych_i_uczeniu_maszynowym/blob/main/README.en.md)
 
 ## Spis Treści 
 * [Zamysł Projektu](https://github.com/Zubkowicz/Praktyczne_wykorzystanie_bibliotek_Pythona_w_analizie_danych_i_uczeniu_maszynowym#zamys%C5%82-projektu)
