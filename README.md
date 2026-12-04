@@ -3,8 +3,8 @@
 ## Spis Treści 
 * [Zamysł Projektu](https://github.com/Zubkowicz/Praktyczne_wykorzystanie_bibliotek_Pythona_w_analizie_danych_i_uczeniu_maszynowym#zamys%C5%82-projektu)
 * [Analizowane Dane](https://github.com/Zubkowicz/Praktyczne_wykorzystanie_bibliotek_Pythona_w_analizie_danych_i_uczeniu_maszynowym#analizowane-dane)
-* [Główne Etapy Analizy](https://github.com/Zubkowicz/Praktyczne_wykorzystanie_bibliotek_Pythona_w_analizie_danych_i_uczeniu_maszynowym#g%C5%82%C3%B3wne-etapy-analizy))
-    - [Czyszczenie Danych](https://github.com/Zubkowicz/Praktyczne_wykorzystanie_bibliotek_Pythona_w_analizie_danych_i_uczeniu_maszynowym#czyszczenie-danych))
+* [Główne Etapy Analizy](https://github.com/Zubkowicz/Praktyczne_wykorzystanie_bibliotek_Pythona_w_analizie_danych_i_uczeniu_maszynowym#g%C5%82%C3%B3wne-etapy-analizy)
+    - [Czyszczenie Danych](https://github.com/Zubkowicz/Praktyczne_wykorzystanie_bibliotek_Pythona_w_analizie_danych_i_uczeniu_maszynowym#czyszczenie-danych)
     - [Analiza Danych](https://github.com/Zubkowicz/Praktyczne_wykorzystanie_bibliotek_Pythona_w_analizie_danych_i_uczeniu_maszynowym#analiza-danych)
     - [Budowa Modelu Predykcyjnego](https://github.com/Zubkowicz/Praktyczne_wykorzystanie_bibliotek_Pythona_w_analizie_danych_i_uczeniu_maszynowym#budowa-modelu-predykcyjnego)
 * [Wykorzystane Technologie i Biblioteki](https://github.com/Zubkowicz/Praktyczne_wykorzystanie_bibliotek_Pythona_w_analizie_danych_i_uczeniu_maszynowym#wykorzystane-technologie-i-biblioteki)
